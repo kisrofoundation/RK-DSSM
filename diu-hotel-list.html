@@ -1,1 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Diu Hotel Directory - Find hotels, beach resorts, guest houses and accommodation in Diu, Ghoghla and Nagoa Beach.">
+<meta name="keywords" content="Diu hotels, Diu resorts, Ghoghla hotels, Nagoa Beach resorts, Diu accommodation, Diu tourism">
+<title>Diu Hotel Directory | Kisro Foundation</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7fa;color:#263445;line-height:1.6}
+header{background:linear-gradient(135deg,#075985,#0891b2);color:white;text-align:center;padding:35px 15px}
+header h1{margin:0;font-size:29px}
+header p{margin:8px 0}
+nav{background:#083344;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.container{max-width:1050px;margin:auto;padding:18px}
+.intro{background:white;padding:20px;border-radius:12px;margin:15px 0;text-align:center}
+.search{width:100%;padding:14px;border:1px solid #ccd5df;border-radius:9px;font-size:16px;margin:10px 0 20px}
+h2{color:#075985}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px}
+.hotel{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 9px #00000012}
+.hotel h3{color:#075985;margin:0 0 8px}
+.hotel p{font-size:14px;margin:5px 0}
+.actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.actions a{padding:9px 13px;border-radius:7px;text-decoration:none;font-size:14px}
+.call{background:#087b50;color:white}
+.map{background:#e0f2fe;color:#075985}
+.section{margin:28px 0}
+.official{background:#e0f2fe;padding:18px;border-radius:12px}
+.official a{color:#075985;font-weight:bold}
+footer{background:#083344;color:white;text-align:center;padding:25px 15px;margin-top:35px}
+footer a{color:#bae6fd}
+.small{font-size:12px;color:#64748b}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Diu Hotel Directory</h1>
+<p>Hotels • Beach Resorts • Guest Houses</p>
+<p>Discover a comfortable stay in Diu, India</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="diu-tourism.html">Tourism</a>
+<a href="books-ebooks.html">Books</a>
+</nav>
+
+<div class="container">
+
+<div class="intro">
+<h2>Welcome to Diu</h2>
+<p>Find accommodation around Ghoghla Beach, Nagoa Beach and Diu City. Explore hotels and resorts and contact them directly.</p>
+</div>
+
+<input class="search" id="search" type="text"
+placeholder="Search hotel, beach or location..."
+oninput="filterHotels()">
+
+<div class="section">
+<h2>Ghoghla Beach Hotels</h2>
+<div class="cards">
+
+<div class="hotel">
+<h3>Hotel Sea View</h3>
+<p>Location: Near Ghoghla Beach, Ghoghla</p>
+<p>Phone: 9979860693</p>
+<div class="actions">
+<a class="call" href="tel:9979860693">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hotel+Sea+View+Ghoghla+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Hotel Premalaya</h3>
+<p>Location: Bandodkar Colony, Ghoghla</p>
+<p>Phone: 9825378079</p>
+<div class="actions">
+<a class="call" href="tel:9825378079">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hotel+Premalaya+Ghoghla+Diu">Google Maps</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Nagoa Beach Resorts</h2>
+<div class="cards">
+
+<div class="hotel">
+<h3>Radhika Beach Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 9824418555, 9924885555</p>
+<div class="actions">
+<a class="call" href="tel:9824418555">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Radhika+Beach+Resort+Nagoa+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Rasal Beach Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 9924552575, 9714315000</p>
+<div class="actions">
+<a class="call" href="tel:9924552575">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rasal+Beach+Resort+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Kostamar Beach Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 8966031101, 9978327246</p>
+<div class="actions">
+<a class="call" href="tel:8966031101">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Kostamar+Beach+Resort+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Krishna Beach Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 8460832577, 9687675347</p>
+<div class="actions">
+<a class="call" href="tel:8460832577">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Krishna+Beach+Resort+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Richie Rich Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 9426713777</p>
+<div class="actions">
+<a class="call" href="tel:9426713777">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Richie+Rich+Resort+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>The Palms Beach Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 9824294048, 9664810124</p>
+<div class="actions">
+<a class="call" href="tel:9824294048">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=The+Palms+Beach+Resort+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Prabhat Beach Resort</h3>
+<p>Location: Nagoa Beach</p>
+<p>Phone: 9978714745</p>
+<div class="actions">
+<a class="call" href="tel:9978714745">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Prabhat+Beach+Resort+Diu">Google Maps</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Diu City Hotels</h2>
+<div class="cards">
+
+<div class="hotel">
+<h3>Azzaro Resort & Spa</h3>
+<p>Location: Fofrara Road, Diu</p>
+<p>Phone: 9824276660</p>
+<div class="actions">
+<a class="call" href="tel:9824276660">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Azzaro+Resort+Spa+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Hotel Kohinoor</h3>
+<p>Location: Fofrara Road, Diu</p>
+<p>Phone: 9824276660</p>
+<div class="actions">
+<a class="call" href="tel:9824276660">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hotel+Kohinoor+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Hotel Apaar</h3>
+<p>Location: Bandar Chowk, Diu</p>
+<p>Phone: 9825107852</p>
+<div class="actions">
+<a class="call" href="tel:9825107852">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hotel+Apaar+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>The Grand Highness</h3>
+<p>Location: Lalshapir Road, Diu</p>
+<p>Phone: 8980030205</p>
+<div class="actions">
+<a class="call" href="tel:8980030205">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=The+Grand+Highness+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Hotel Apana</h3>
+<p>Location: Fort Road, Diu</p>
+<p>Phone: 9825990314</p>
+<div class="actions">
+<a class="call" href="tel:9825990314">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hotel+Apana+Diu">Google Maps</a>
+</div>
+</div>
+
+<div class="hotel">
+<h3>Hotel Samrat</h3>
+<p>Location: Near Vegetable Market, Diu</p>
+<p>Phone: 9727325249</p>
+<div class="actions">
+<a class="call" href="tel:9727325249">Call Hotel</a>
+<a class="map" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hotel+Samrat+Diu">Google Maps</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="official">
+<h2>Official Diu Hotel Directory</h2>
+<p>For additional hotels, guest houses and accommodation details, visit the official Diu District Administration directory.</p>
+<p><a href="https://diu.gov.in/hotels/" target="_blank">View Complete Official Hotel List →</a></p>
+</div>
+
+<div class="section">
+<h2>Important Information</h2>
+<p>This is an independent tourist information directory by Kisro Foundation. It is not an official government website. Hotel details and telephone numbers are based on the published district directory and may change.</p>
+<p>Please contact hotels directly to confirm availability, room rates and facilities before booking.</p>
+</div>
+
+</div>
+
+<footer>
+<h3>Kisro Foundation – Diu</h3>
+<p>Tourism Information | Science Awareness | Research</p>
+<p><a href="index.html">Home</a> | <a href="diu-tourism.html">Explore Diu</a></p>
+<p>© 2026 Kisro Foundation. All Rights Reserved.</p>
+</footer>
+
+<script>
+function filterHotels(){
+let value=document.getElementById("search").value.toLowerCase();
+document.querySelectorAll(".hotel").forEach(function(card){
+card.style.display=card.innerText.toLowerCase().includes(value)?"block":"none";
+});
+}
+</script>
+
+</body>
+</html>
 
