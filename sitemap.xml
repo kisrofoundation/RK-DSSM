@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://kisrofoundation.github.io/RK-DSSM/</loc>
   </url>
+
   <url>
     <loc>https://kisrofoundation.github.io/RK-DSSM/kisro-foundation-diu.html</loc>
   </url>
+
   <url>
     <loc>https://kisrofoundation.github.io/RK-DSSM/diu-tourism.html</loc>
   </url>
+
+  <url>
+    <loc>https://kisrofoundation.github.io/RK-DSSM/books-ebooks.html</loc>
+  </url>
+
 </urlset>
+
 
