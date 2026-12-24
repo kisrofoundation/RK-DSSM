@@ -108,5 +108,24 @@ https://kisrofoundation.github.io/RK-DSSM/
 
 ---
 
+## 11. Download Research Papers
+
+The RK-DSSM research documents are available in the following languages:
+
+### English
+[Download English Research Paper (PDF)](RK-DSSM-Research-Paper.pdf)
+
+### Hindi
+[डाउनलोड हिंदी रिसर्च पेपर (PDF)](RK-DSSM-Hindi.pdf)
+
+### Gujarati
+[ગુજરાતી સંશોધન પેપર ડાઉનલોડ કરો (PDF)](RK-DSSM-Gujarati-Final.pdf)
+
+## 12. Research DOI
+
+[View Research Publication on Zenodo](https://doi.org/10.5281/zenodo.24917793)
+
+---
+
 **© Kisro Foundation – Independent Research Initiative**
 
