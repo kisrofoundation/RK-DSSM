@@ -90,7 +90,7 @@ Future research will focus on:
 **Dineshkumar Lalgi**  
 Independent Space Science Researcher  
 Kisro Foundation  
-Diu, India
+Ghoghla-Diu, India
 
 ## 9. Feedback and Collaboration
 
