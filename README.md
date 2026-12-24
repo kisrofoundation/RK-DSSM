@@ -58,7 +58,7 @@ Further work is required, including:
 
 **Research Paper Title:**
 
-*A Hypothetical Rahu-Ketu Dual-Shadow Model at 6.4 au: Proposed Geometry and the Dilaso Spiral Wave Force Hypothesis*
+*A Hypothetical Rahu-Ketu Dual-Shadow Model at 6.4 AU: Proposed Geometry and the Dilaso Spiral Wave Force Hypothesis*
 
 Research publication record:
 
