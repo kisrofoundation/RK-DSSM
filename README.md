@@ -5,7 +5,7 @@
 
 Developed by: **Dineshkumar Lalgi**  
 Research Initiative: **Kisro Foundation**  
-Location: Diu, India
+Location: Ghoghla-Diu, India
 
 ---
 
